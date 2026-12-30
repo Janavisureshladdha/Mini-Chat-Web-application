@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Edit the message of ID : <%= editchat.id %></p>
+    <form action="/viewchats/<%= editchat.id %>?_method=patch" method="post">
+    <textarea name="message" style="width: 200px;"><%= editchat.message %></textarea>
+    <button>Edit</button>
+    </form>
+</body>
+</html>
